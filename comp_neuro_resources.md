@@ -29,6 +29,7 @@ Here, you'll find links to various tools, articles, datasets, and more, related 
 - [Elements of FMRI](https://torwager.github.io/elements-of-fmri-tutorials/) - Elements of Functional Magnetic Resonance Imaging, interactive tutorial
 - [nervous-system-atlas](https://github.com/aycibatuhan/nervous-system-atlas) - Clinical Neuroanatomy Atlas
 - [Paperclip Datasets](paperclip.gxl.ai/datasets) - a tool that builds structured tables of data pulled from published research
+- [iBCI Dataset Catalog](https://ewinapun.com/datasets/) - Curated list of publicly accessible intracortical BCI neural datasets
 
 ## 🛠️ Software, Code & Tools
 
