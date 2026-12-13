@@ -81,6 +81,7 @@ Here, you'll find links to various tools, articles, datasets, and more, related 
 - [ggbrat](https://github.com/jorittmo/ggbrat) - Brain Atlases for ggplot2
 - [Every area of the human cortex](https://amyleesterling.github.io/human-brain/somatotopy.html?areas=every) - very cool interactive brain visualizaions
 - [BrainRosetta](https://github.com/iPsych/BrainRosetta)- A browser-based brain atlas explorer with hierarchical parcellations and coordinate lookup.
+- [yabplot](https://github.com/teanijarv/yabplot) - Python library for creating publication-quality 3D brain visualizations
 
 ## 🎓 Education & Learning
 
